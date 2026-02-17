@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: solvx-ws-proxy
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: node server.js
+    envVars:
+      - key: ALLOWED_ORIGINS
+        value: https://solvx-remote-access.vercel.app,http://localhost
